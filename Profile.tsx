@@ -18,9 +18,9 @@ function Profile() {
   return (
     <div>
       <h2>Student profile</h2>
-      <p>Name: {data.name}</p>
-      <p>Email: {data.email}</p>
-      <p>Phone: {data.phone}</p>
+      <p>Name: Nazar Pliushch</p>
+      <p>Email: 123123@gmail.com</p>
+      <p>Phone: +3801813813</p>
     </div>
   );
 }
